@@ -1,5 +1,6 @@
 #!/bin/bash
 
+#Added an comment
 # Download bam files and call peaks.
 
 ENCODE=https://www.encodeproject.org/files
